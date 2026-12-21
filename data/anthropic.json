@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:01:20Z",
+  "updated_at": "2026-12-21T00:08:26Z",
   "sources": {
     "organization": "https://rdap.arin.net/registry/entity/AP-2440",
     "asn": "https://rdap.arin.net/registry/autnum/{asn}",
@@ -13,13 +13,13 @@
     {
       "asn": 4167,
       "name": "AP-2440-4167",
-      "observed_at": "2026-12-19T16:00:00Z",
+      "observed_at": "2026-12-20T16:00:00Z",
       "prefixes": []
     },
     {
       "asn": 60808,
       "name": "AP-2440-60808",
-      "observed_at": "2026-12-19T16:00:00Z",
+      "observed_at": "2026-12-20T16:00:00Z",
       "prefixes": [
         "209.249.57.0/24"
       ]
@@ -27,7 +27,7 @@
     {
       "asn": 399358,
       "name": "ANTHROPIC",
-      "observed_at": "2026-12-19T16:00:00Z",
+      "observed_at": "2026-12-20T16:00:00Z",
       "prefixes": [
         "160.79.104.0/23",
         "2607:6bc0::/48",
@@ -37,19 +37,46 @@
     {
       "asn": 400243,
       "name": "ANTHROPIC-2",
-      "observed_at": "2026-12-19T16:00:00Z",
+      "observed_at": "2026-12-20T16:00:00Z",
       "prefixes": []
     },
     {
       "asn": 401551,
       "name": "ANTHROPIC-3",
-      "observed_at": "2026-12-19T16:00:00Z",
+      "observed_at": "2026-12-20T16:00:00Z",
       "prefixes": []
     }
   ],
   "crawlers": {
     "creationTime": "2026-12-19T23:26:35Z",
     "prefixes": [
+      {
+        "ipv4Prefix": "34.31.25.14/32"
+      },
+      {
+        "ipv4Prefix": "34.60.73.195/32"
+      },
+      {
+        "ipv4Prefix": "34.66.255.143/32"
+      },
+      {
+        "ipv4Prefix": "34.67.187.248/32"
+      },
+      {
+        "ipv4Prefix": "34.68.65.207/32"
+      },
+      {
+        "ipv4Prefix": "34.70.177.231/32"
+      },
+      {
+        "ipv4Prefix": "34.71.122.171/32"
+      },
+      {
+        "ipv4Prefix": "34.171.207.92/32"
+      },
+      {
+        "ipv4Prefix": "136.71.21.147/32"
+      },
       {
         "ipv4Prefix": "216.73.216.0/22"
       },
